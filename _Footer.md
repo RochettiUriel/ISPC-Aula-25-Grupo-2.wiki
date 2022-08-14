@@ -1,1 +1,1 @@
-a
+Repositorio común del Grupo 2, aula 25 de la carrera de Desarrollo Web y Aplicación Digitales de ISPC. 2022
